@@ -11,18 +11,14 @@ I'm a **Computer Engineer**, graduated from **Düzce University**, and I work as
 so my daily work is about things real users notice: clean and fast screens, solid state
 management, reliable API integration and smooth releases.
 
-Outside of work, my main interest is **AI and deep learning**. I like to learn by building,
-so each new topic turns into a project:
+Outside of work, my main interest is **AI and deep learning**. The areas I focus on:
 
 - **LLM agents**: systems that plan, use tools and look up knowledge to get a task done
 - **AI safety**: how these agents can be tricked with prompt injection, and how to stop it
 - **Deep learning for images**: training vision models on real data, including cell
   microscopy images from drug research
-- **Honest evaluation**: checking that a model has really learned the task, not just found
-  a shortcut in the data
 
-Because I come from mobile, the place where these two worlds meet excites me most:
-**AI that runs on the phone** and agents that can use apps safely.
+My focus is where mobile and AI meet: **on-device AI** and safe **mobile AI agents**.
 
 ---
 
