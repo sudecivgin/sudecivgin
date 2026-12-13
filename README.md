@@ -35,7 +35,6 @@ My focus is where mobile and AI meet: **on-device AI** and safe **mobile AI agen
 
 - **[LLM GUI agent safety](https://github.com/sudecivgin/llm-gui-agent-safety-research)**: prompt-injection attacks and defenses for LLM agents that control phones
 - **[Drug MoA prediction](https://github.com/sudecivgin/drug-moa-prediction-dl)**: a drug's mechanism of action from cell microscopy images, with deep learning
-- **[BankMate](https://github.com/sudecivgin/bankmate)**: multi-agent AI banking assistant with RAG, guardrails and MCP
 
 ### 🌱 Currently learning
 - 🧠 **Deep learning**: training vision models in PyTorch, from transfer learning to fine-tuning
