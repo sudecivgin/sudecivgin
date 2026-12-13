@@ -52,15 +52,15 @@ Because I come from mobile, the place where these two worlds meet excites me mos
 
 **Mobile**
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,firebase,androidstudio&theme=dark" />
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+<p>
+<img src="https://skillicons.dev/icons?i=react,ts,js,firebase,androidstudio&theme=dark" height="40" /> <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" height="40" />
+</p>
 
 **AI / ML**
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,docker,postgres&theme=dark" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-0e7c7b?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MCP-0b2545?style=for-the-badge" />
+<p>
+<img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,docker,postgres&theme=dark" height="40" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="40" /> <img src="https://img.shields.io/badge/RAG-0e7c7b?style=for-the-badge" height="40" /> <img src="https://img.shields.io/badge/MCP-0b2545?style=for-the-badge" height="40" />
+</p>
 
 ---
 
