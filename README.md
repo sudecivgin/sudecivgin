@@ -2,7 +2,7 @@
 <img src="duck.gif" width="500" />
 </p>
 
-# Hi, I'm Sude 🌻
+# Hi, I'm Sude Çıvgın 🌻
 
 ### 🚀 About me
 
