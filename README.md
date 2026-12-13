@@ -40,8 +40,6 @@ My focus is where mobile and AI meet: **on-device AI** and safe **mobile AI agen
 ### 🌱 Currently learning
 - 🧠 **Deep learning**: training vision models in PyTorch, from transfer learning to fine-tuning
 - 🤖 **LLM agents**: how they plan, use tools and retrieve knowledge, and how they can be tricked
-- 📏 **Honest evaluation**: making sure a good score means the model really learned the task
-
 ---
 
 ### 🛠️ Tools
